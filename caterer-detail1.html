@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caterer Detail | EventEase</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .price-tier th, .price-tier td {
+      text-align: center;
+    }
+    .menu-tab-pane {
+      padding: 1rem 0;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header Section -->
+<section class="bg-primary text-white py-4">
+  <div class="container">
+    <h2>Ghanshyam Caterers</h2>
+    <p>Specializing in Authentic Continental Cuisine | ⭐⭐⭐⭐⭐</p>
+    <p><strong>Location:</strong> Mumbai | <strong>Contact:</strong> +91-9988776655</p>
+  </div>
+</section>
+
+<!-- Image + Description Section -->
+<section class="container my-5">
+  <div class="row">
+    <div class="col-md-6">
+      <img src="https://shreeghanshyamcaterers.com/img/logo-text.png" class="img-fluid rounded" alt="EuroFeast Caterers">
+    </div>
+    <div class="col-md-6">
+      <h4>About Us</h4>
+      <p>Ghanshyam delivers fine European cuisine with a flair of elegance and taste. Known for our gourmet presentations and sophisticated menu, we serve everything from French delicacies to Mediterranean classics.</p>
+      <ul>
+        <li>Over 300+ high-end events served</li>
+        <li>Michelin-trained chefs</li>
+        <li>Special vegan & gluten-free continental menus</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Menu Tabs Section -->
+<section class="container my-5">
+  <h4 class="mb-4">Explore Our Continental Menu</h4>
+  <ul class="nav nav-tabs" id="menuTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="appetizer-tab" data-bs-toggle="tab" data-bs-target="#appetizer" type="button" role="tab">Appetizers</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="main-tab" data-bs-toggle="tab" data-bs-target="#main" type="button" role="tab">Main Course</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="dessert-tab" data-bs-toggle="tab" data-bs-target="#dessert" type="button" role="tab">Desserts</button>
+    </li>
+  </ul>
+  <div class="tab-content border p-3" id="menuTabsContent">
+    <div class="tab-pane fade show active menu-tab-pane" id="appetizer" role="tabpanel">
+      <ul>
+        <li>Bruschetta with Tomato & Basil</li>
+        <li>Cheese Stuffed Mushrooms</li>
+        <li>Garlic Bread with Cheese</li>
+        <li>Greek Salad Cups</li>
+      </ul>
+    </div>
+    <div class="tab-pane fade menu-tab-pane" id="main" role="tabpanel">
+      <ul>
+        <li>Grilled Chicken with Creamy Mushroom Sauce</li>
+        <li>Pasta Alfredo / Arrabiata</li>
+        <li>Veg Lasagna</li>
+        <li>Stuffed Bell Peppers</li>
+      </ul>
+    </div>
+    <div class="tab-pane fade menu-tab-pane" id="dessert" role="tabpanel">
+      <ul>
+        <li>Tiramisu</li>
+        <li>Chocolate Mousse</li>
+        <li>Fruit Tart</li>
+        <li>Panna Cotta</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Table Section -->
+<section class="container my-5">
+  <h4 class="mb-4">Continental Cuisine Pricing</h4>
+  <table class="table table-bordered price-tier">
+    <thead class="table-primary">
+      <tr>
+        <th>No. of Guests</th>
+        <th>Basic (Appetizers + Main)</th>
+        <th>Standard (All Courses)</th>
+        <th>Premium (Live Stations + Beverages)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>50-100</td>
+        <td>₹500/plate</td>
+        <td>₹750/plate</td>
+        <td>₹1000/plate</td>
+      </tr>
+      <tr>
+        <td>100-300</td>
+        <td>₹450/plate</td>
+        <td>₹700/plate</td>
+        <td>₹950/plate</td>
+      </tr>
+      <tr>
+        <td>300+</td>
+        <td>₹400/plate</td>
+        <td>₹650/plate</td>
+        <td>₹900/plate</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Booking Section -->
+<section class="container my-5">
+  <div class="card p-4">
+    <h5>Plan Your Event with EuroFeast</h5>
+    <p>Book now for an unforgettable gourmet experience.</p>
+    <form>
+      <div class="mb-3">
+        <label for="eventDate" class="form-label">Event Date</label>
+        <input type="date" class="form-control" id="eventDate">
+      </div>
+      <div class="mb-3">
+        <label for="guests" class="form-label">Number of Guests</label>
+        <input type="number" class="form-control" id="guests" placeholder="e.g., 100">
+      </div>
+      <button class="btn btn-primary" type="submit">Request Booking</button>
+    </form>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
